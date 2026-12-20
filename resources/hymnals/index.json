@@ -1,0 +1,118 @@
+{
+  "collection": "Adventist hymnals",
+  "source": "https://www.hymnal.pro/",
+  "retrieved": "2026-12-16",
+  "language_count": 7,
+  "hymnal_count": 10,
+  "hymn_count": 5397,
+  "pdf_count": 3799,
+  "hymnals": [
+    {
+      "id": "sda-hymnal",
+      "title": "SDA Hymnal",
+      "language": "en",
+      "count": 695,
+      "pdf_count": 694,
+      "json": "json/sda-hymnal.json",
+      "source": "https://www.hymnal.pro/sda-hymnal.html"
+    },
+    {
+      "id": "church-hymnal-1940",
+      "title": "Church Hymnal 1940",
+      "language": "en",
+      "count": 703,
+      "pdf_count": 702,
+      "json": "json/church-hymnal-1940.json",
+      "source": "https://www.hymnal.pro/church-hymnal-1940.html"
+    },
+    {
+      "id": "himnario-adventista-2010",
+      "title": "Himnario Adventista 2010",
+      "language": "es",
+      "count": 613,
+      "pdf_count": 613,
+      "json": "json/himnario-adventista-2010.json",
+      "source": "https://www.hymnal.pro/himnario-adventista-2010.html"
+    },
+    {
+      "id": "himnario-adventista-1962",
+      "title": "Himnario Adventista 1962",
+      "language": "es",
+      "count": 527,
+      "pdf_count": 527,
+      "json": "json/himnario-adventista-1962.json",
+      "source": "https://www.hymnal.pro/himnario-adventista-1962.html"
+    },
+    {
+      "id": "hymnes-et-louanges",
+      "title": "Hymnes et louanges",
+      "language": "fr",
+      "count": 654,
+      "pdf_count": 653,
+      "json": "json/hymnes-et-louanges.json",
+      "source": "https://www.hymnal.pro/hymnes-et-louanges.html"
+    },
+    {
+      "id": "krsanske-adventisticke-himne",
+      "title": "Kršćanske adventističke himne",
+      "language": "hr",
+      "count": 490,
+      "pdf_count": 0,
+      "json": "json/krsanske-adventisticke-himne.json",
+      "source": "https://www.hymnal.pro/krsanske-adventisticke-himne.html"
+    },
+    {
+      "id": "hinario-adventista",
+      "title": "Hinário Adventista",
+      "language": "pt",
+      "count": 610,
+      "pdf_count": 610,
+      "json": "json/hinario-adventista.json",
+      "source": "https://www.hymnal.pro/hinario-adventista.html"
+    },
+    {
+      "id": "innario-avventista",
+      "title": "Innario Avventista",
+      "language": "it",
+      "count": 568,
+      "pdf_count": 0,
+      "json": "json/innario-avventista.json",
+      "source": "https://www.hymnal.pro/innario-avventista.html"
+    },
+    {
+      "id": "adventnata-pesnarika",
+      "title": "Адвентната песнарка",
+      "language": "bg",
+      "count": 300,
+      "pdf_count": 0,
+      "json": "json/adventnata-pesnarika.json",
+      "source": "https://www.hymnal.pro/adventnata-pesnarika.html"
+    },
+    {
+      "id": "coritario",
+      "title": "Coritario Adventista",
+      "language": "es",
+      "count": 237,
+      "pdf_count": 0,
+      "json": "json/coritario.json",
+      "source": "https://www.hymnal.pro/coritario.html"
+    }
+  ],
+  "pdf_failures": [
+    [
+      "sda-hymnal",
+      641,
+      "https://www.hymnal.pro/sda-hymnal/pdf/641.pdf"
+    ],
+    [
+      "church-hymnal-1940",
+      703,
+      "https://www.hymnal.pro/church-hymnal-1940/pdf/703.pdf"
+    ],
+    [
+      "hymnes-et-louanges",
+      654,
+      "https://www.hymnal.pro/hymnes-et-louanges/pdf/654.pdf"
+    ]
+  ]
+}
